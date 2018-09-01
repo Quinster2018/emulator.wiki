@@ -1,0 +1,3 @@
+start on boot load
+Run as search engine on tor proxy with orbot vpn with proxy
+and configure to run inside the puffin browser emulator.as it stays safe in there encrypted cloud[https://b.puffin.com/u/6kvU](Https://Gitshadow_browser/emulator)
